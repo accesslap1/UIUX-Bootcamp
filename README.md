@@ -1,3 +1,3 @@
 # Coffee Menu
 - Coffee
-- Tea
+- Tea $25,000
